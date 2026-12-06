@@ -1,0 +1,13 @@
+BarberAI — site de démonstration (fait par Saïd)
+
+Contenu :
+- index.html : le site complet, prêt à mettre en ligne (aucune installation nécessaire)
+- photos/ : les photos utilisées (garder ce dossier à côté de index.html)
+- source/BarberAI.tsx : le code React d'origine (pour un développeur)
+
+Mise en ligne : déposer index.html + le dossier photos sur un hébergeur de site statique
+(GitHub Pages, Netlify, Vercel...). Rien d'autre à configurer.
+
+Important : c'est une démo. Les salons, avis, créneaux et réservations sont fictifs ;
+rien n'est enregistré sur un serveur. Les photos doivent avoir une licence valable
+avant toute diffusion publique.
