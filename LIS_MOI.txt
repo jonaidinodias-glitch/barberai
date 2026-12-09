@@ -1,9 +1,13 @@
-Barber AI Pro · logiciel de salon (conçu par Saïd)
+BarberAI — site de démonstration (fait par Saïd)
 
-Fichiers à déposer ensemble dans un dépôt GitHub (ex. « Barber-AI ») :
-- barber-pro.html        l'appli du salon : agenda, clients, diagnostic, caisse, réglages
-- manifest-pro.webmanifest, sw-barber.js, icon-barber.svg   installation sur téléphone, tablette et PC
+Contenu :
+- index.html : le site complet, prêt à mettre en ligne (aucune installation nécessaire)
+- photos/ : les photos utilisées (garder ce dossier à côté de index.html)
+- source/BarberAI.tsx : le code React d'origine (pour un développeur)
 
-Premier lancement : bouton « chargez une journée d'exemple » pour voir l'appli remplie.
-Réglages : nom du salon, équipe, prestations, produits, texte du SMS de rappel, carte de fidélité.
-Données : enregistrées sur l'appareil. Exporter une sauvegarde chaque semaine (Réglages).
+Mise en ligne : déposer index.html + le dossier photos sur un hébergeur de site statique
+(GitHub Pages, Netlify, Vercel...). Rien d'autre à configurer.
+
+Important : c'est une démo. Les salons, avis, créneaux et réservations sont fictifs ;
+rien n'est enregistré sur un serveur. Les photos doivent avoir une licence valable
+avant toute diffusion publique.
