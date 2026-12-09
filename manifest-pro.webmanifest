@@ -1,1 +1,0 @@
-{"name":"Barber AI Pro","short_name":"Barber AI","description":"Logiciel de salon : agenda, clients, diagnostic, caisse.","start_url":"./barber-pro.html","scope":"./","display":"standalone","background_color":"#0A0A0A","theme_color":"#0A0A0A","lang":"fr","icons":[{"src":"icon-barber.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
