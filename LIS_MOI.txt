@@ -11,3 +11,8 @@ Mise en ligne : déposer index.html + le dossier photos sur un hébergeur de sit
 Important : c'est une démo. Les salons, avis, créneaux et réservations sont fictifs ;
 rien n'est enregistré sur un serveur. Les photos doivent avoir une licence valable
 avant toute diffusion publique.
+
+Documents juridiques (ajoutés le 10/12/2026) :
+- legal/ : mentions légales, confidentialité, cookies, CGU, CGV, contrat de sous-traitance
+- legal/infos.js : LE SEUL fichier à remplir (SIRET, adresse, téléphone, médiateur...).
+  Les infos s'affichent automatiquement sur le site et sur toutes les pages juridiques.
